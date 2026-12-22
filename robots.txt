@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://georgeu029.github.io/florida-storm-history/sitemap.xml
